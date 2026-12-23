@@ -1,10 +1,10 @@
 # Polis
 
-[![Polis trailer](trailer.jpg)](https://github.com/Danieldim96/polis/releases/download/v1.5.0/Polis-trailer-Troy.mp4)
+[![Polis trailer](trailer.jpg)](https://github.com/Danieldim96/polis/releases/download/v1.5.1/Polis-trailer-City.mp4)
 
 A real-time strategy game of the ancient world, for Mac, Windows and Linux. In English and Bulgarian.
 
-**[⬇ Download the latest version](../../releases/latest)** · **[▶ Trailer (3 min, 93 MB)](https://github.com/Danieldim96/polis/releases/download/v1.5.0/Polis-trailer-Troy.mp4)**
+**[⬇ Download the latest version](../../releases/latest)** · **[▶ Trailer (1:49, 96 MB)](https://github.com/Danieldim96/polis/releases/download/v1.5.1/Polis-trailer-City.mp4)**
 
 | Your computer | File |
 |---|---|
@@ -31,7 +31,7 @@ Everyone needs the same version of the game. Players on the same network can joi
 
 Стратегия в реално време за древния свят, за Mac, Windows и Linux. На български и английски.
 
-**[⬇ Изтегли последната версия](../../releases/latest)** · **[▶ Трейлър (3 мин, 93 MB)](https://github.com/Danieldim96/polis/releases/download/v1.5.0/Polis-trailer-Troy.mp4)**
+**[⬇ Изтегли последната версия](../../releases/latest)** · **[▶ Трейлър (1:49, 96 MB)](https://github.com/Danieldim96/polis/releases/download/v1.5.1/Polis-trailer-City.mp4)**
 
 | Твоят компютър | Файл |
 |---|---|
