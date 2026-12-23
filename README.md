@@ -1,10 +1,10 @@
 # Bronze and Song
 
-[![Bronze and Song trailer](trailer.jpg)](https://github.com/Danieldim96/polis/releases/download/v1.5.1/Polis-trailer-City.mp4)
+[![Bronze and Song trailer](trailer.jpg)](https://github.com/Danieldim96/polis/releases/download/v1.6.0/Bronze-and-Song-trailer.mp4)
 
 A real-time strategy game of the ancient world, for Mac, Windows and Linux. In English and Bulgarian. Up to version 1.5.1 it was called Polis; saved games and progress carry over.
 
-**[⬇ Download the latest version](../../releases/latest)** · **[▶ Trailer (1:49, 96 MB)](https://github.com/Danieldim96/polis/releases/download/v1.5.1/Polis-trailer-City.mp4)**
+**[⬇ Download the latest version](../../releases/latest)** · **[▶ Trailer (1:54, 97 MB)](https://github.com/Danieldim96/polis/releases/download/v1.6.0/Bronze-and-Song-trailer.mp4)**
 
 | Your computer | File |
 |---|---|
@@ -31,7 +31,7 @@ Everyone needs the same version of the game. Players on the same network can joi
 
 Стратегия в реално време за древния свят, за Mac, Windows и Linux. На български и английски. До версия 1.5.1 се казваше „Полис“; записите и напредъкът се запазват.
 
-**[⬇ Изтегли последната версия](../../releases/latest)** · **[▶ Трейлър (1:49, 96 MB)](https://github.com/Danieldim96/polis/releases/download/v1.5.1/Polis-trailer-City.mp4)**
+**[⬇ Изтегли последната версия](../../releases/latest)** · **[▶ Трейлър (1:54, 97 MB)](https://github.com/Danieldim96/polis/releases/download/v1.6.0/Bronze-and-Song-trailer.mp4)**
 
 | Твоят компютър | Файл |
 |---|---|
