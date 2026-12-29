@@ -4,7 +4,7 @@
 
 A real-time strategy game of the ancient world, for Mac, Windows and Linux. In English and Bulgarian. Up to version 1.5.1 it was called Polis.
 
-Version 3.0.0 runs on a new engine, Unity 6. **Progress and saved games from 2.0.0 do not carry over yet**; they stay on your computer, and [2.0.0](https://github.com/Danieldim96/polis/releases/tag/v2.0.0) is still available.
+Since version 3.0.0 it runs on a new engine, Unity 6. **Progress and saved games from 2.0.0 carry over**: the first start of 3.0.1 or newer offers to copy them. Settings are not copied. [2.0.0](https://github.com/Danieldim96/polis/releases/tag/v2.0.0) is still available, and your files from it stay as they are.
 
 **[⬇ Download the latest version](../../releases/latest)** · **[▶ Trailer (1:54, 97 MB)](https://github.com/Danieldim96/polis/releases/download/v1.6.0/Bronze-and-Song-trailer.mp4)**
 
@@ -33,7 +33,7 @@ Everyone needs the same version of the game. Players on the same network can joi
 
 Стратегия в реално време за древния свят, за Mac, Windows и Linux. На български и английски. До версия 1.5.1 се казваше „Полис“.
 
-Версия 3.0.0 върви на нов енджин, Unity 6. **Напредъкът и записите от 2.0.0 още не се пренасят**; те остават на компютъра ти, а [2.0.0](https://github.com/Danieldim96/polis/releases/tag/v2.0.0) още може да се изтегли.
+От версия 3.0.0 играта върви на нов енджин, Unity 6. **Напредъкът и записите от 2.0.0 се пренасят**: при първото пускане на 3.0.1 или по-нова играта предлага да ги копира. Настройките не се копират. [2.0.0](https://github.com/Danieldim96/polis/releases/tag/v2.0.0) още може да се изтегли, а файловете ти от нея остават, както са.
 
 **[⬇ Изтегли последната версия](../../releases/latest)** · **[▶ Трейлър (1:54, 97 MB)](https://github.com/Danieldim96/polis/releases/download/v1.6.0/Bronze-and-Song-trailer.mp4)**
 
